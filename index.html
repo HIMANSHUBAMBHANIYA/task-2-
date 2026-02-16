@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>College Event Landing Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Continuous Left-to-Right Slider */
+    .slider-track {
+      display: flex;
+      width: max-content;
+      animation: scrollLTR 25s linear infinite;
+    }
+
+    @keyframes scrollLTR {
+      0% { transform: translateX(-50%); }
+      100% { transform: translateX(0%); }
+    }
+  </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <header class="bg-white shadow sticky top-0 z-50">
+    <nav class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-xl font-bold text-purple-600">TechFest 2026</h1>
+
+      <ul class="hidden md:flex gap-6 font-medium">
+        <li><a href="#about" class="hover:text-purple-600">About</a></li>
+        <li><a href="#schedule" class="hover:text-purple-600">Schedule</a></li>
+        <li><a href="#highlights" class="hover:text-purple-600">Highlights</a></li>
+        <li><a href="#gallery" class="hover:text-purple-600">Gallery</a></li>
+        <li><a href="#register" class="hover:text-purple-600">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="max-w-6xl mx-auto px-6 py-16 text-center">
+    <h2 class="text-4xl md:text-5xl font-bold leading-tight">
+      Welcome to <span class="text-purple-600">TechFest 2026</span> 🚀
+    </h2>
+
+    <p class="mt-6 text-lg text-gray-600 max-w-2xl mx-auto">
+      Join us for an exciting college event packed with workshops, competitions, speakers, and networking opportunities.
+    </p>
+
+    <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="#register"
+        class="bg-purple-600 text-white px-8 py-3 rounded-xl shadow hover:bg-purple-700 transition">
+        Register Now
+      </a>
+
+      <a href="#schedule"
+        class="border border-purple-600 text-purple-600 px-8 py-3 rounded-xl hover:bg-purple-50 transition">
+        View Schedule
+      </a>
+    </div>
+
+    <div class="mt-10 flex flex-wrap justify-center gap-6 text-gray-700">
+      <div class="bg-white px-6 py-4 rounded-2xl shadow">
+        📅 <b>Date:</b> 20 March 2026
+      </div>
+      <div class="bg-white px-6 py-4 rounded-2xl shadow">
+        📍 <b>Venue:</b> College Auditorium
+      </div>
+      <div class="bg-white px-6 py-4 rounded-2xl shadow">
+        🎟️ <b>Entry:</b> Free
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="bg-white py-16">
+    <div class="max-w-6xl mx-auto px-6">
+      <h3 class="text-3xl font-bold text-center">About the Event</h3>
+
+      <p class="mt-6 text-gray-600 text-center max-w-3xl mx-auto">
+        TechFest 2026 is our annual college event where students showcase innovation, creativity, and technical skills.
+        The event features coding competitions, guest speakers, workshops, and fun activities.
+      </p>
+    </div>
+  </section>
+
+  <!-- Schedule -->
+  <section id="schedule" class="py-16">
+    <div class="max-w-6xl mx-auto px-6">
+      <h3 class="text-3xl font-bold text-center">Event Schedule</h3>
+
+      <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-white p-6 rounded-2xl shadow">
+          <h4 class="font-bold text-xl text-purple-600">10:00 AM - Opening Ceremony</h4>
+          <p class="text-gray-600 mt-2">Welcome speech and introduction.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl shadow">
+          <h4 class="font-bold text-xl text-purple-600">11:00 AM - Workshop</h4>
+          <p class="text-gray-600 mt-2">Hands-on learning with experts.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl shadow">
+          <h4 class="font-bold text-xl text-purple-600">01:00 PM - Coding Contest</h4>
+          <p class="text-gray-600 mt-2">Compete and win exciting prizes.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl shadow">
+          <h4 class="font-bold text-xl text-purple-600">03:00 PM - Guest Speaker</h4>
+          <p class="text-gray-600 mt-2">Motivational talk from industry leaders.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights -->
+  <section id="highlights" class="bg-white py-16">
+    <div class="max-w-6xl mx-auto px-6">
+      <h3 class="text-3xl font-bold text-center">Event Highlights</h3>
+
+      <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl shadow hover:shadow-lg transition bg-gray-50">
+          <h4 class="font-bold text-lg">🏆 Competitions</h4>
+          <p class="text-gray-600 mt-2">Coding, quiz, and fun challenges.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl shadow hover:shadow-lg transition bg-gray-50">
+          <h4 class="font-bold text-lg">🎤 Guest Speakers</h4>
+          <p class="text-gray-600 mt-2">Learn from industry professionals.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl shadow hover:shadow-lg transition bg-gray-50">
+          <h4 class="font-bold text-lg">🤝 Networking</h4>
+          <p class="text-gray-600 mt-2">Meet students, mentors, and recruiters.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Slider -->
+  <section id="gallery" class="py-16 bg-gray-50">
+    <div class="max-w-6xl mx-auto px-6">
+      <h3 class="text-3xl font-bold text-center">College Fest Highlights 📸</h3>
+
+      <p class="mt-4 text-gray-600 text-center max-w-2xl mx-auto">
+        Some amazing moments from our previous events — workshops, competitions, fun & celebrations!
+      </p>
+
+      <div class="mt-10 overflow-hidden rounded-2xl border bg-white shadow">
+        <div class="slider-track gap-6 p-6">
+
+          <!-- Set 1 -->
+          <img src="https://tse1.mm.bing.net/th/id/OIP.jEfgKTEi-6UbEmSon1hHVQHaE7?pid=Api&P=0&h=180" class="w-80 h-48 object-cover rounded-xl shadow" />
+          <img src="https://tse3.mm.bing.net/th/id/OIP.kXS4gVimz9JentajBRUTwgHaFj?pid=Api&P=0&h=180" class="w-80 h-48 object-cover rounded-xl shadow" />
+          <img src="https://tse4.mm.bing.net/th/id/OIP.zN13tUFvGKRh12XdlOXDFgHaCU?pid=Api&P=0&h=180" class="w-80 h-48 object-cover rounded-xl shadow" />
+          <img src="https://tse4.mm.bing.net/th/id/OIP.KqBonusP5mDq46_bFlf_RwHaE8?pid=Api&P=0&h=180" class="w-80 h-48 object-cover rounded-xl shadow" />
+        
+          <!-- Set 2 (duplicate for infinite scroll) -->
+          <img src="https://tse1.mm.bing.net/th/id/OIP.jEfgKTEi-6UbEmSon1hHVQHaE7?pid=Api&P=0&h=180" class="w-80 h-48 object-cover rounded-xl shadow" />
+          <img src="https://tse3.mm.bing.net/th/id/OIP.kXS4gVimz9JentajBRUTwgHaFj?pid=Api&P=0&h=180" class="w-80 h-48 object-cover rounded-xl shadow" />
+          <img src="https://tse4.mm.bing.net/th/id/OIP.zN13tUFvGKRh12XdlOXDFgHaCU?pid=Api&P=0&h=180" class="w-80 h-48 object-cover rounded-xl shadow" />
+          <img src="https://tse4.mm.bing.net/th/id/OIP.KqBonusP5mDq46_bFlf_RwHaE8?pid=Api&P=0&h=180" class="w-80 h-48 object-cover rounded-xl shadow" />
+          
+
+        </div>
+      </div>
+
+      <p class="mt-4 text-center text-sm text-gray-500">
+        (Tip: Replace demo images with your real college fest photos)
+      </p>
+    </div>
+  </section>
+
+  <!-- Register -->
+  <section id="register" class="py-16">
+    <div class="max-w-6xl mx-auto px-6">
+      <h3 class="text-3xl font-bold text-center">Register Now</h3>
+
+      <form class="mt-10 max-w-2xl mx-auto bg-white p-8 rounded-2xl shadow">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <input type="text" placeholder="Full Name"
+            class="border p-3 rounded-xl w-full focus:ring-2 focus:ring-purple-500 outline-none" />
+
+          <input type="email" placeholder="Email Address"
+            class="border p-3 rounded-xl w-full focus:ring-2 focus:ring-purple-500 outline-none" />
+        </div>
+
+        <input type="text" placeholder="College Name"
+          class="border p-3 rounded-xl w-full mt-6 focus:ring-2 focus:ring-purple-500 outline-none" />
+
+        <button type="submit"
+          class="mt-6 w-full bg-purple-600 text-white py-3 rounded-xl hover:bg-purple-700 transition">
+          Submit Registration
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 py-6 text-center">
+    <p>© 2026 TechFest. Organized by Your College Name.</p>
+  </footer>
+
+</body>
+</html>
